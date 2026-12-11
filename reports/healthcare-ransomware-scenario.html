@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A structured analysis of a simulated ransomware incident affecting a U.S. healthcare clinic.">
+  <title>Healthcare Clinic Ransomware Scenario — Signal &amp; Response</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="reports.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body><div class="page-shell">
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">S<span>R</span></span><span class="brand-name">SIGNAL <i>&</i> RESPONSE</span></a><nav aria-label="Main navigation"><a href="index.html">Reports</a><a href="../index.html#about">About</a><a class="nav-cta" href="../index.html#subscribe">Get updates <span>↗</span></a></nav></header>
+  <main class="report-article">
+    <a class="back-link" href="index.html">← All reports</a>
+    <p class="eyebrow">CASE FILE 001 &nbsp; / &nbsp; PRACTICE ANALYSIS</p>
+    <h1>Ransomware at a<br><em>healthcare clinic</em></h1>
+    <p class="report-deck">A simulated incident exercise about a phishing attachment, ransomware, and disruption to patient-care operations.</p>
+    <div class="report-meta"><span>SCENARIO ANALYSIS</span><span>5 MIN READ</span><span>ENTRY DATE: 17 MAY 2026</span></div>
+    <aside class="scenario-banner"><strong>Training scenario</strong><p>This case is based on an educational scenario in the portfolio repository. It does not identify a real clinic or document a verified public breach. The available scenario provides no external sources or named attacker.</p></aside>
+    <div class="report-layout"><article class="report-body">
+      <section><h2>Executive summary</h2><p>The scenario describes a small U.S. primary-care clinic whose staff lose access to computers, medical records, and business software. A malicious email attachment is described as the initial access route; ransomware then encrypts critical files and halts operations. The clinic shuts down affected systems and seeks technical assistance. The scenario does not establish the incident date, attacker identity, data theft, ransom amount, recovery outcome, or whether patient care was delayed.</p></section>
+      <section><h2>What the scenario states</h2><ul><li>Employees reported being unable to access files and work software.</li><li>A ransom note appeared on affected computers and claimed files were encrypted.</li><li>Targeted phishing emails with a malicious attachment are described as the entry point.</li><li>Ransomware encryption disrupted operations, and the organization shut down computer systems.</li><li>The clinic contacted organizations for reporting and technical assistance.</li></ul></section>
+      <section><h2>Attack path</h2><div class="attack-path"><div><span>01</span><strong>Phishing email</strong><p>Targeted messages reach clinic employees.</p></div><i>→</i><div><span>02</span><strong>Attachment</strong><p>A downloaded attachment installs malware, according to the scenario.</p></div><i>→</i><div><span>03</span><strong>Encryption</strong><p>Ransomware encrypts critical files and interrupts work.</p></div></div><p class="uncertainty">The exercise does not describe the malware execution method, privilege escalation, lateral movement, persistence, command-and-control, or whether data was exfiltrated. Those steps should remain unknown rather than assumed.</p></section>
+      <section><h2>Impact and response</h2><p>The stated impact is loss of access to records and software, resulting in a business shutdown. The scenario does not quantify downtime, financial loss, affected records, or patient harm. It says the clinic shut down its computer systems and sought assistance; it does not specify containment actions, backups, restoration, law-enforcement reporting, or regulatory notifications.</p></section>
+      <section><h2>Defensive takeaways</h2><ol><li><strong>Prepare for safe clinical continuity.</strong> Maintain tested procedures for essential care when electronic records and scheduling systems are unavailable.</li><li><strong>Reduce attachment risk.</strong> Use layered email filtering, attachment sandboxing where available, and practical phishing reporting guidance.</li><li><strong>Limit ransomware spread.</strong> Keep systems patched, use least privilege, segment critical services, and restrict unnecessary administrative access.</li><li><strong>Recover from isolated backups.</strong> Maintain offline or immutable backups and test restoration of the systems needed to resume clinical operations.</li><li><strong>Preserve evidence and coordinate.</strong> Follow the incident response plan, isolate affected devices where safe, preserve relevant logs, and involve qualified responders.</li></ol></section>
+      <section><h2>Confidence and open questions</h2><p><strong>Confidence:</strong> High that these points are present in the exercise text; no independent verification is available.</p><ul><li>When did the incident occur? The entry date is 17 May 2026, but the event date is not given. The text says Tuesday morning; that should not be treated as a verified calendar date.</li><li>Was data accessed or stolen, or was it only encrypted?</li><li>How many systems, records, and staff were affected?</li><li>What was the ransom demand, and was a payment made?</li><li>How were systems restored, and how long did recovery take?</li><li>Were patient services delayed or redirected?</li></ul></section>
+      <section><h2>Sources and scope</h2><p>This analysis is based only on the educational scenario in the repository’s <em>Incident journal 1</em> file. No external sources were provided. Attacker attribution and claims about the group’s targeting history are therefore unverified and omitted from the findings above.</p></section>
+    </article><aside class="report-sidebar"><p class="eyebrow">AT A GLANCE</p><dl><dt>INCIDENT TYPE</dt><dd>Ransomware scenario</dd><dt>ORGANIZATION</dt><dd>Small U.S. healthcare clinic</dd><dt>INITIAL ACCESS</dt><dd>Phishing attachment (scenario-stated)</dd><dt>CONFIRMED DATE</dt><dd>Not provided</dd><dt>ATTRIBUTION</dt><dd>Unknown</dd></dl><a class="template-link" href="incident-report-template.md">Open the incident report template ↗</a></aside></div>
+  </main>
+  <footer><a class="brand" href="../index.html"><span class="brand-mark">S<span>R</span></span><span class="brand-name">SIGNAL <i>&</i> RESPONSE</span></a><span class="footer-note">INDEPENDENT RESEARCH · PERTH, AUSTRALIA</span><span class="copyright">© <span id="year">2026</span> SIGNAL &amp; RESPONSE</span></footer>
+</div><script src="../script.js"></script></body>
+</html>
