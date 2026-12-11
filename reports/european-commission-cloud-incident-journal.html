@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A source-cited journal entry about the March 2026 European Commission Europa.eu cloud incident.">
+  <title>European Commission Cloud Incident — Signal &amp; Response</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="reports.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body><div class="page-shell">
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">S<span>R</span></span><span class="brand-name">SIGNAL <i>&</i> RESPONSE</span></a><nav aria-label="Main navigation"><a href="index.html">Reports</a><a href="../index.html#about">About</a><a class="nav-cta" href="../index.html#subscribe">Get updates <span>↗</span></a></nav></header>
+  <main class="report-article">
+    <a class="back-link" href="index.html">← All reports</a>
+    <p class="eyebrow">JOURNAL ENTRY 002 &nbsp; / &nbsp; REAL INCIDENT</p>
+    <h1>European Commission<br><em>cloud incident</em></h1>
+    <p class="report-deck">A journal entry on the cyber incident affecting cloud infrastructure used to host the Commission’s Europa.eu web presence.</p>
+    <div class="report-meta"><span>INCIDENT JOURNAL</span><span>ENTRY DATE: 12 DEC 2026</span><span>INCIDENT DETECTED: 24 MAR 2026</span></div>
+    <div class="report-layout"><article class="report-body">
+      <section><h2>Description</h2><p>On 24 March 2026, the European Commission detected a cyberattack affecting cloud infrastructure that hosted its public web presence on the Europa.eu platform. The Commission contained the incident without disrupting the availability of the Europa websites. Its early findings indicated that data may have been taken from the affected websites; the investigation into the full impact was ongoing when the Commission published its statement. The Commission said that its internal systems were not affected. <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_748/IP_26_748_EN.pdf">European Commission statement, 27 March 2026</a>.</p></section>
+      <section><h2>Tool(s) used</h2><p>No cybersecurity tools were used for this journal entry. Sources reviewed: the European Commission’s statement and <a href="https://cert.europa.eu/blog/european-commission-cloud-breach-trivy-supply-chain">CERT-EU’s incident analysis</a>.</p></section>
+      <section><h2>The 5 W’s</h2><ul>
+        <li><strong>Who:</strong> The actor responsible for the compromise of the Commission’s cloud environment has not been conclusively identified in the cited public reports. CERT-EU assessed with high confidence that initial access came through the Trivy supply-chain compromise, which Aqua Security attributed to TeamPCP. This does not by itself establish who carried out every later action.</li>
+        <li><strong>What:</strong> An AWS cloud account associated with the Europa.eu web hosting platform was compromised, and data was exfiltrated. CERT-EU reported that the published dataset was about 91.7 GB compressed and included personal data. The Commission said its internal systems were not affected.</li>
+        <li><strong>When:</strong> CERT-EU’s timeline places the initial access on 19 March 2026. The Commission detected the incident on 24 March, disclosed it publicly on 27 March, and CERT-EU reported that the dataset was published on 28 March.</li>
+        <li><strong>Where:</strong> Cloud infrastructure hosting the Commission’s public web presence on the Europa.eu platform. The cited public reports do not establish the physical location of the affected cloud resources.</li>
+        <li><strong>Why:</strong> The motive has not been established in the cited reports. CERT-EU reported that a data extortion group published the exfiltrated dataset; this does not confirm the original actor’s motive.</li>
+      </ul></section>
+      <section><h2>Additional notes</h2><p>The incident affected the cloud environment supporting public websites, but the Commission said its internal systems were not affected. CERT-EU reported that no websites were taken offline and no service interruptions were observed. The Commission said its investigation was ongoing, so the full impact should be treated as unresolved in this entry.</p></section>
+      <section><h2>Sources</h2><ol><li><a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_748/IP_26_748_EN.pdf">European Commission, “Commission responds to cyber-attack on its Europa web platform,” 27 March 2026.</a></li><li><a href="https://cert.europa.eu/blog/european-commission-cloud-breach-trivy-supply-chain">CERT-EU, “European Commission cloud breach: a supply-chain compromise,” 2 April 2026.</a></li></ol></section>
+    </article><aside class="report-sidebar"><p class="eyebrow">AT A GLANCE</p><dl><dt>INCIDENT TYPE</dt><dd>Cloud compromise and data exfiltration</dd><dt>ORGANIZATION</dt><dd>European Commission</dd><dt>PLATFORM</dt><dd>Europa.eu web hosting on AWS</dd><dt>DETECTION</dt><dd>24 March 2026</dd><dt>ATTRIBUTION</dt><dd>Initial access linked to Trivy compromise; actor not conclusively identified</dd></dl></aside></div>
+  </main>
+  <footer><a class="brand" href="../index.html"><span class="brand-mark">S<span>R</span></span><span class="brand-name">SIGNAL <i>&</i> RESPONSE</span></a><span class="footer-note">INDEPENDENT RESEARCH · PERTH, AUSTRALIA</span><span class="copyright">© <span id="year">2026</span> SIGNAL &amp; RESPONSE</span></footer>
+</div><script src="../script.js"></script></body>
+</html>
