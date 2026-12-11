@@ -1,8 +1,8 @@
-# European Commission Cloud Incident
+# Real Case 001: European Commission Cloud Incident
 
 **Date:** 12 December 2026
 
-**Entry:** Real case-001
+**Entry:** Real Case 001
 
 ## Description
 
