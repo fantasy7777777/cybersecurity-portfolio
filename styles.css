@@ -2,3 +2,10 @@
 
 .subscribe-follow { position: relative; z-index: 1; flex-shrink: 0; }
 @media (max-width: 650px) { .subscribe-follow { margin-top: 26px; } }
+.featured-card { color: inherit; text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
+.featured-card:hover { border-color: #9dba73; transform: translateY(-2px); }
+.featured-card:focus-visible { outline: 3px solid #80ae42; outline-offset: 4px; }
+.read-report { display: inline-flex; align-items: center; gap: 10px; padding: 10px 13px; border: 1px solid #cad8bf; border-radius: 3px; color: #31443a; font-size: 10px; font-weight: 700; transition: background .2s ease, border-color .2s ease; }
+.read-report span { color: #709e36; font-size: 15px; }
+.featured-card:hover .read-report { background: #f0f5e8; border-color: #9dba73; }
+.featured-card:focus-visible .read-report { background: #f0f5e8; }
