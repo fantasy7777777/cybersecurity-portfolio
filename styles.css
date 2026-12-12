@@ -9,3 +9,4 @@
 .read-report span { color: #709e36; font-size: 15px; }
 .featured-card:hover .read-report { background: #f0f5e8; border-color: #9dba73; }
 .featured-card:focus-visible .read-report { background: #f0f5e8; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 18px; }
